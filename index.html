@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Colombia Experiencia Turística - Descubre Barranquilla, Cartagena, Santa Marta y Medellín. Festividades, hospedaje y tours inolvidables." />
+  <meta name="keywords"
+    content="Colombia, turismo, Barranquilla, Cartagena, Santa Marta, Medellín, Carnaval, Feria de las Flores, hotel, tours" />
+  <title>Colombia Experiencia Turística | Barranquilla • Cartagena • Santa Marta • Medellín</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇨🇴</text></svg>" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#/" class="navbar-brand" id="nav-brand">
+        <div class="logo-icon">🇨🇴</div>
+        <div class="brand-text">
+          <span class="brand-name">Colombia Turística</span>
+          <span class="brand-tagline">Experiencias & Festividades</span>
+        </div>
+      </a>
+      <div class="navbar-links" id="navbar-links">
+        <a href="#/" id="nav-home">Inicio</a>
+        <a href="#/destinos" id="nav-destinos">Destinos</a>
+        <a href="#/rooms" id="nav-rooms">Hospedaje</a>
+        <a href="#/tours" id="nav-tours">Tours</a>
+      </div>
+      <div class="navbar-actions" id="navbar-actions">
+        <a href="#/login" class="btn btn-sm btn-ghost">Iniciar Sesión</a>
+        <a href="#/register" class="btn btn-sm btn-primary">Registrarse</a>
+      </div>
+      <button class="navbar-toggle" onclick="toggleMobileMenu()" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- APP -->
+  <main id="app"></main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-name">🇨🇴 Colombia Turística</div>
+          <p>Descubre la magia de Colombia a través de sus ciudades más vibrantes. Barranquilla, Cartagena, Santa Marta
+            y Medellín te esperan con festividades únicas y experiencias inolvidables.</p>
+          <div class="footer-social">
+            <a href="#">f</a><a href="#">ig</a><a href="#">tw</a><a href="#">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4>Destinos</h4>
+          <div class="footer-links">
+            <a href="#/destinos/barranquilla">Barranquilla</a>
+            <a href="#/destinos/cartagena">Cartagena</a>
+            <a href="#/destinos/santa-marta">Santa Marta</a>
+            <a href="#/destinos/medellin">Medellín</a>
+            <a href="#/destinos/monteria">Montería</a>
+            <a href="#/destinos/san-antero">San Antero</a>
+          </div>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <div class="footer-links">
+            <a href="#/rooms">Hospedaje</a>
+            <a href="#/tours">Tours</a>
+            <a href="#/login">Mi Cuenta</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <div class="footer-links">
+            <a href="#">📍 Colombia</a>
+            <a href="#">📞 +57 (300) 123-4567</a>
+            <a href="#">✉️ info@colombiaturistica.co</a>
+            <a href="#">🕐 24/7 Disponible</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Colombia Experiencia Turística. Todos los derechos reservados.</span>
+        <span>Hecho con ❤️ en Colombia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- SCRIPTS -->
+  <script src="js/data.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
